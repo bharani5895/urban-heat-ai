@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pkl
+*.egg-info/
+venv/
+.env
+
+# Data (too large for GitHub)
+data/raw/
+data/processed/
+
+# Node
+frontend/node_modules/
+frontend/build/
+
+# GEE credentials
+.config/
+.env
